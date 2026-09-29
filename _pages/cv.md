@@ -9,14 +9,17 @@ redirect_from:
 
 {% include base_path %}
 
-*Last updated 12 March 2026*
+*Last updated 29 September 2026*
 
 You can find a PDF version of my complete CV [here.](../files/Luber_CV.pdf)
 
 Academic Appointments
 ======
+**Postdoctoral Fellow**  
+Science Research Initiative, University of Utah, Salt Lake City, UT, *08/2026 - Present*  
+
 **Lecturer in Astronomy/Postdoctoral Science Fellow**  
-Columbia University, New York, NY, *07/2022 - Present*  
+Columbia University, New York, NY, *07/2022 - 07/2026*  
 
 **Adjunct Lecturer in Physics & Astronomy**  
 Barnard College, New York, NY, *Fall 2025, Spring 2024/25/26*  
@@ -70,10 +73,10 @@ K. M. Hess, **N. M. Luber**, X. Fernández, \[27 authors\], [*CHILES: HI morphol
 Other Publications
 ======
 
-Henco Arlow, D.J. Pisano, \[2 authors\], **Nicholas Luber**, \[4 authors], *CHILES XII: The HI evolution of Luminous Compact Blue Galaxies
-between 0 $< z <$ 0.48*, *submitted to MNRAS*
+Henco Arlow, D.J. Pisano, \[2 authors\], **Nicholas Luber**, \[4 authors], [*CHILES XII: The HI evolution of Luminous Compact Blue Galaxies
+between 0 < z < 0.48*](https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag738A/abstract), MNRAS, 548, 738, arXiv: 2604.13679
 
-Kelley M. Hess, John Hibbard, \[2 authors\], **Nicholas M. Luber**, \[8 authors\], [*CHILES X: Molecular and atomic gas at intermediate redshift*](https://ui.adsabs.harvard.edu/abs/2025arXiv251007966H/abstract), A&A 705, A163, arXiv: 2510.07966
+Kelley M. Hess, John Hibbard, \[2 authors\], **Nicholas M. Luber**, \[8 authors\], [*CHILES X: Molecular and atomic gas at intermediate redshift*](https://ui.adsabs.harvard.edu/abs/2025arXiv251007966H/abstract), A&A, 705, A163, arXiv: 2510.07966
 
 Hansung Gim, Min Yun, **Nicholas M. Luber**, Emmanuel Momjian, D.J. Pisano, Kelley M. Hess, Julia Blue Bird, Lucas Hunt, [*The CHILES Continuum \& Polarization Survey-II: Radio Continuum Source Catalog and Radio Properties*](https://ui.adsabs.harvard.edu/abs/2025AJ....170...60G/abstract), AJ, 170, 60, arXiv: 2504.20200
 
@@ -90,7 +93,9 @@ J. Blue Bird, J. Davis, **N. Luber**, \[15 authors\], [*CHILES VI: HI and H$\alp
 
 Mentored Students
 ======
-**Mariska Laky**, Undergraduate Research Assistant, Barnard College, Columbia University  
+**Dafina Burlakova**, High School Research Student, Stuyvesant High School
+
+**Mariska Laky**, Undergraduate Research Assistant, Barnard College  
 
 **Colby Malcom**, Undergraduate Research Assistant, Columbia University  
 *Current Graduate student at University of Leiden*  
@@ -121,6 +126,8 @@ Green Bank Telescope 18B-357, D.J. Pisano, Jennifer Donovan Meyer, Evan Smith, \
 
 Talks and Posters
 ======
+**Invited Seminar**, HEAP Seminar, University of Utah, Salt Lake City, UT
+
 **Invited Talk** Galaxies/AGN Journal Club, STScI, Baltimore, MD *03/2026*
 
 **Colloquium,** Barnard College, Columbia University, New York, NY *02/2026*
@@ -163,7 +170,10 @@ Talks and Posters
 Teaching
 ======
 **Seminar Instructor:**
-* *Frontiers of Science - Columbia University, 07/2022-Present*  
+* *Principles of Scientific Inquiry - University of Utah, Fall 2026*
+Discussion based course aimed at introducing science as a body of knowledge, a process, and a human endeavor.
+
+* *Frontiers of Science - Columbia University, 07/2022-07/2026*  
 Discussion-based course using four different scientific fields as material for learning scientific habits of mind. 
 
 **Lecture Instructor:**
@@ -214,6 +224,8 @@ Outreach
 
 In the Media
 =====
+*Episode 27: Making a Milky Way, Searching for dwarfs, and elusive black holes*, StarXiv Podcast, Feature, December 2025
+
 *A distant galaxy is being strangled by the cosmic web*, NewScientist, Interview/Feature, November 2025
 
 *Core Conversations: Nicholas Luber CC’18*, Columbia College Core Conversations, Interview/Feature, September 2025
