@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-*Last updated 29 September 2026*
+*Last updated 7 December 2026*
 
 You can find a PDF version of my complete CV [here.](../files/Luber_CV.pdf)
 
@@ -103,6 +103,8 @@ Mentored Students
 
 Accepted Telescope Proposals
 ======
+Very Large Array 27A-084, Jennifer Donovan Meyer, Emmanuel Momjian, \[3 authors\], **Nick Luber**, \[6 authors\] 2026, *CHILES with RFI Blanking: Recovering HI Behind the RFI*, -/180 hrs. 
+
 Very Large Array 25A-364, Gregory Walsh, **Nicholas Luber**, 2025, *The State of HI Across The Major Merger Sequence*, 75/90 hrs.
 
 Very Large Array 24A-355, Sabrina Stierwalt, **Nick Luber**, Nitya Kallivayalil, \[3 authors\], 2024, *Gas Kinematics in Dwarf-Dwarf Interactions: Fueling Hierarchical Assembly*, 180/180 hrs.
